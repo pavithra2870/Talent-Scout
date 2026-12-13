@@ -1,0 +1,21 @@
+﻿role,location,should_ask,unsure,note
+Data Analyst,Bangalore,no,,clear
+Data Analyst,Banglore,no,,"misspelt city, should be corrected"
+Product Intern,Bangalore,no,,clear
+Software Engineer,Austin,no,,clear
+Mechanical Engineer,Houston,no,,clear
+Registered Nurse,Chicago,no,,clear
+Frontend Developer,London,no,?,"London, UK is the obvious default"
+Accountant,Pune,no,,clear
+GenAI Engineer,Hyderabad,no,,clear
+HR Business Partner,Mumbai,no,,clear
+Engineer,Texas,yes,,both role and place are broad
+Engineer,Austin,yes,,which kind of engineer
+Manager,Bangalore,yes,,which kind of manager
+Analyst,New York,yes,,which kind of analyst
+Consultant,Delhi,yes,,which field
+Data Analyst,,yes,,no location
+Data Analyst,Texas,yes,?,whole state or a city
+Software Engineer,Springfield,yes,,many Springfields
+Associate,Chennai,yes,,which kind of associate
+Developer,Remote,yes,?,"which developer, which country"
