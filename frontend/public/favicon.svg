@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Talent Market Scout</title>
+  <rect width="64" height="64" rx="10" fill="#142a6b"/>
+  <!-- Market bars inside a scout's lens -->
+  <circle cx="28" cy="28" r="18" fill="#fbefd2" stroke="#f2d9a0" stroke-width="5"/>
+  <rect x="18" y="28" width="6" height="10" fill="#71421b"/>
+  <rect x="25" y="22" width="6" height="16" fill="#7d1434"/>
+  <rect x="32" y="17" width="6" height="21" fill="#142a6b"/>
+  <path d="M41 41 L54 54" stroke="#f2d9a0" stroke-width="8" stroke-linecap="round"/>
+</svg>
