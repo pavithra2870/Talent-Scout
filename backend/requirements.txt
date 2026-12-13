@@ -1,0 +1,15 @@
+langgraph
+langgraph-checkpoint-sqlite
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+langchain
+langchain-core
+langchain-groq
+langchain-nvidia-ai-endpoints
+langfuse
+pydantic
+pydantic-settings
+httpx
+fastapi
+uvicorn
+pytest
