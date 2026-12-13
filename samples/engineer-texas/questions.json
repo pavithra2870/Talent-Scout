@@ -1,0 +1,10 @@
+[
+  {
+    "question": "Which engineering discipline? (e.g., Software, Electrical, Mechanical)",
+    "answer": "Software engineer"
+  },
+  {
+    "question": "Which city or region in Texas? (e.g., Austin, Dallas, Houston)",
+    "answer": "Austin"
+  }
+]
