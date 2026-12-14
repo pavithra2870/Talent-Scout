@@ -4,6 +4,11 @@ A human-in-the-loop agent, built with LangGraph and LangChain, that turns a hiri
 
 The model reads and writes text. Code calculates every number, so each one traces back to real job postings.
 
+## Videos
+
+- [Project walkthrough](https://vimeo.com/1255127879): the architecture, graph, code and design decisions.
+- [Agent run](https://vimeo.com/1255131566): one request from start to finished brief.
+
 ## How one run works
 
 ![How one run works](docs/pipeline.svg)
