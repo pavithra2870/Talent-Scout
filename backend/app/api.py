@@ -120,7 +120,7 @@ def _stream(payload, thread_id: str) -> StreamingResponse:
                              headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
 
 
-@app.get("/api/health")
+@app.api_route("/api/health", methods=["GET", "HEAD"])  # uptime monitors send HEAD
 def health():
     return {"ok": True}
 
