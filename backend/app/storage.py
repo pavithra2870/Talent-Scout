@@ -1,6 +1,7 @@
 """Where run state is kept: SQLite in data/ locally, Postgres (Supabase) when DATABASE_URL is set."""
 
 import sqlite3
+from functools import lru_cache
 
 from langgraph.checkpoint.base import BaseCheckpointSaver
 from langgraph.store.base import BaseStore
@@ -10,12 +11,14 @@ from app.config import ROOT, get_settings
 DATA_DIR = ROOT / "data"
 
 
+@lru_cache
 def _pool(url: str):
+    """One pool shared by everything: Supabase's session pooler allows only 15 connections."""
     from psycopg.rows import dict_row
     from psycopg_pool import ConnectionPool
 
     # prepare_threshold=None: Supabase's connection pooler does not support prepared statements.
-    return ConnectionPool(url, max_size=5, check=ConnectionPool.check_connection,
+    return ConnectionPool(url, min_size=1, max_size=4, open=True, check=ConnectionPool.check_connection,
                           kwargs={"autocommit": True, "prepare_threshold": None, "row_factory": dict_row})
 
 
